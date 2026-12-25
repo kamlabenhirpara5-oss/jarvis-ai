@@ -22,7 +22,7 @@ WEB_SEARCH_MAX_USES = "5"
 # ElevenLabs Indian voice presets. Leave empty to use the built-in Indian
 # voices (default preset: indian_male). Override any of them with your own
 # voice ID from the ElevenLabs Voice Library.
-# ELEVENLABS_VOICE_INDIAN_MALE = ""
+# ELEVENLABS_VOICE_INDIAN_MALE = "CYZATUZ1tjgW8es1QfPG"
 # ELEVENLABS_VOICE_INDIAN_FEMALE = ""
 # ELEVENLABS_VOICE_HINDI = ""
 # ELEVENLABS_VOICE_HINGLISH = ""
