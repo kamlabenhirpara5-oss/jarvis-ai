@@ -14,7 +14,7 @@ compatibility_date = "2026-12-01"
 [vars]
 # auto = Gemini if GEMINI_API_KEY is set, else Claude. Can also be "gemini" or "anthropic".
 AI_PROVIDER = "auto"
-GEMINI_MODEL = "gemini-3.8-flash"
+GEMINI_MODEL = "gemini-3.5-flash-lite"
 CLAUDE_MODEL = "claude-sonnet-5-5"
 MAX_TOKENS = "1024"
 DAILY_LIMIT = "600"
