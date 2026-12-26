@@ -316,7 +316,7 @@ export async function handleGeminiChat(
   let useThinkingOff = true;
   const buildPayload = (): Json => {
     const generationConfig: Json = { maxOutputTokens: maxTokens };
-    if (useThinkingOff && /gemini-(2\.5|3|4)/i.test(model)) {
+    if (useThinkingOff && /gemini-(2\.5/i.test(model)) {
       generationConfig.thinkingConfig = { thinkingBudget: 0 };
     }
     const payload: Json = {
