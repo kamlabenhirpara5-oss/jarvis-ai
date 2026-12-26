@@ -250,7 +250,10 @@ async function consumeGeminiStream(
 const GEMINI_ENDPOINT = "https://generativelanguage.googleapis.com/v1beta/models";
 
 async function callGemini(env: Env, model: string, payload: Json): Promise<Response> {
-  const url = `${GEMINI_ENDPOINT}/${encodeURIComponent(model)}:streamGenerateContent?alt=sse`;
+  const url = `${GEMINI_ENDPOINT}/${encodeURIComponent(model)}:streamGenerateContent?alt=sse`;  for (const c of payload.contents || []) {
+    const first = c.parts?.find((p: Json) => p.functionCall);
+    if (first) first.thoughtSignature = "skip_thought_signature_validator";
+  }
   return fetch(url, {
     method: "POST",
     headers: {
